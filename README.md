@@ -28,7 +28,6 @@ This is Ayush Shrivastava from India 🚀 who is an experienced developer in Jav
 - 👨🏽‍💻 Sometimes, do coding on **Codeforces** & **Codechef**;
 - 💼 Currently working at **Microsoft** as a **Software Development Engineer**;
 - 😄 You can contact me from here: 📫(ayush.shrivastavaujn@gmail.com);
-- 📝 [My Resume](https://drive.google.com/file/d/1cRKHjlH7upqUvBKTzCFyA0flfQSspZ6G/view?usp=sharing)
 
 <details>
 <summary>📊 Github Stats</summary>
