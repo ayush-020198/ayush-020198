@@ -29,10 +29,3 @@ This is Ayush Shrivastava from India 🚀 who is an experienced developer in Jav
 - 💼 Currently working at **Microsoft** as a **Software Development Engineer**;
 - 😄 You can contact me from here: 📫(ayush.shrivastavaujn@gmail.com);
 
-<details>
-<summary>📊 Github Stats</summary>
-
-<p align="center"> <img src="https://github-readme-stats.vercel.app/api?username=ayush-020198&show_icons=true&theme=gotham" alt="Ayush Shrivastava | Stats" />
-
-</details>
-
