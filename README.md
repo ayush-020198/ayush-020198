@@ -24,7 +24,7 @@ This is Ayush Shrivastava from India 🚀 who is an experienced developer in Jav
 
 ## Some of My Stuffs:
 
-- 🔭 Did a research project based on machine learning;
+- 🔭 Adding AI/ML to day to day life usages like for some repetitive coding tasks, version upgrades and other form of automations;
 - 👨🏽‍💻 Sometimes, do coding on **Codeforces** & **Codechef**;
 - 💼 Currently working at **Microsoft** as a **Software Development Engineer**;
 - 😄 You can contact me from here: 📫(ayush.shrivastavaujn@gmail.com);
